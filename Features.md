@@ -30,4 +30,4 @@ This parser is written to support most conventions known from your math classes,
 ###### Instead
 - `2-5`
 ###### Note
-This does not concern brackets, as in `(2+x)+(5+y)`
+This does not concern brackets, as in `(2+x)+(5+y)`, but only raw values.
