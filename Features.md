@@ -32,12 +32,7 @@ You can [add new functions](https://github.com/Ardenian/ExpressionParser/wiki/Gu
 
 `a*x^2+b*x+c`
 
-You can add variables and assign values to them:
-
-```
-expression.Data.Variables.Add("x",5);
-expression.Data.Variables["x"] = 10;
-```
+You can [add new variables](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-variable), even to parsed expressions.
 
 ### Supported
 
