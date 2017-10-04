@@ -24,10 +24,12 @@ This parser is written to support most conventions known from your math classes,
 ###### Instead
 - `(2*x)*(+2+x)`
 - `2*(x+2)`
-##### Leading '+'-operators
+##### Leading operators
 ###### Example
 - `+2-5`
+- `+(2+x)`
 ###### Instead
 - `2-5`
+- `(2+x)`
 ###### Note
-This does not concern brackets, as in `(2+x)+(5+y)`, but only raw values.
+This does not concern the '-' operator, you can make it a lead as in `-(5+x)`. If you would like an operator to have a certain behaviour and supporting being lead, check out [Guide: Add special behaviour to an operator](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-special-behaviour-to-an-operator)
