@@ -9,6 +9,15 @@ var parsedExpression = parser.ParseToExpression(expression);
 
 ### What you can do vs. what you cannot do
 This parser is written to support most conventions known from your math classes, however, please pay close attention to what is supported and what isn't. 
+
+## Overview
+
+### Operators
+
+### Functions
+
+### Variables
+
 ### Supported
 
 ##### Multiple '-'-operator changing sign
