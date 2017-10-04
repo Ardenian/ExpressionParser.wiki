@@ -17,3 +17,5 @@ Here you can find guides about different features and opportunities to change th
 ##### Implementation
 
 #### Supporting a new data type.
+
+#### Add special behaviour to an operator
