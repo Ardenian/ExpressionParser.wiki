@@ -1,3 +1,4 @@
 This Step by Step guide explains the functionality of this parser, why and how to use it. 
 
 ### 1. What is an expression parser and why should I use it ?
+When coding in certain environments, you might quickly come to the need of a formula to calculate a value. One or another hardcoded object might not hurt, but it could become inconvenient and messy once you need a lot of different formulae. Wouldn't it be great to simply write the mathematical expression and get a value from it, instead of creating a hardcoded object over and over again ? That's exactly what you can do with this parser. The parser takes a string, parses it and returns a value [a expression tree]. This is also incredibly useful once you get into serialization, for example.
