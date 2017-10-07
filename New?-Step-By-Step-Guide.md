@@ -8,10 +8,10 @@ There are different objects which are essential in the process of a string becom
 
 [ExpParser](https://github.com/Ardenian/ExpressionParser/blob/master/ExpressionParser/Ardenian/Libraries/ExpressionParser/ExpParser.cs) - Here is where the magic happens. Create an object of this type and you can give it a string to produce something else, like a value. 
 
-### 3. First Example 
-
-### 4. Working with the Expression Tree
-
 [ParserData](https://github.com/Ardenian/ExpressionParser/blob/master/ExpressionParser/Ardenian/Libraries/ExpressionParser/Data) - How does the parser know what is an operator, what is a function and how to deal with them ? Everything can be found in the ParserData. Some value types, like `int` and `double`, are supported by default, but you can also add your own definitions by giving the parser via constructor an object implementing the interface `IParserData`.
 
 [Expression](https://github.com/Ardenian/ExpressionParser/blob/master/ExpressionParser/Ardenian/Libraries/ExpressionParser/Expression.cs) - The Parser does not actually produce a value, but an expression tree. An expression trees consist of parsed parts, easily allowing to change values like variables and even functions and operators, if you need to. If you need a value from a string more than once, don't parse the string again and again, but keep the parsed expression being returned by the parser and return the value from it. 
+
+### 3. First Example 
+
+### 4. Working with the Expression Tree
