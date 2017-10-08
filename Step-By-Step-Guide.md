@@ -14,4 +14,15 @@ There are different objects which are essential in the process of a string becom
 
 ### 3. First Example 
 
+First of all, we need to create the parser. As long as the type is supported, we can use the parameterless constructor. You might want to take a look on [how to support a new data type by default](https://github.com/Ardenian/ExpressionParser/wiki/Guides#supporting-a-new-data-type). By default, `int`, `float` and `double` are supported.
+
+`var parser = new ExpParser<int>();`
+
+Now we can use this parser to get want we want from the parser.
+```
+var s = "MaX(5+11, 1-9)";
+var expression = parser.ParseToExpression(s);
+var value = expression.ToValue()
+```
+
 ### 4. Working with the Expression Tree
