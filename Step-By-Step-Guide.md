@@ -50,3 +50,4 @@ Console.WriteLine($"f(1) = {expression.ToValue()}");
 expression.Data.Variables["x"] = 2;
 Console.WriteLine($"f({expression.Data.Variables["x"]}) = {expression.ToValue()}");
 ```
+As you can see, there is no need to parse the string again, saving us precious performance. 
