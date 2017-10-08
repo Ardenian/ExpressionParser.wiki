@@ -5,8 +5,8 @@ Here you can find guides about different features and opportunities to change th
 #### Overview: ParserData
 
 #### Add a new variable
-##### Variables
-##### Implementation
+
+For adding and changing variables at runtime, see [this](https://github.com/Ardenian/ExpressionParser/wiki/Step-By-Step-Guide#4-working-with-the-expression-tree-and-variables).
 
 #### Add a new operator
 ##### Operator
