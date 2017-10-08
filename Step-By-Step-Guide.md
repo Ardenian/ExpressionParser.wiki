@@ -48,5 +48,5 @@ Changing variables works the same way:
 expression.Data.Variables.Add("x", 1);
 Console.WriteLine($"f(1) = {expression.ToValue()}");
 expression.Data.Variables["x"] = 2;
-Console.WriteLine($"f(expression.Data.Variables["x"]) = {expression.ToValue()}");
+Console.WriteLine($"f({expression.Data.Variables["x"]}) = {expression.ToValue()}");
 ```
