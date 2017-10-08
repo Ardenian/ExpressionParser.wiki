@@ -42,7 +42,7 @@ expression.Data.Variables.Add("a", 5);
 expression.Data.Variables.Add("b", 10);
 expression.Data.Variables.Add("c", 25);
 ```
-This would be a parabola with the equation f(x) = 5 * x^2 + 10 * x + 2.
+This would be a parabola with the equation f(x) = 5 * x^2 + 10 * x + 25.
 Changing variables works the same way:
 ```
 expression.Data.Variables.Add("x", 1);
