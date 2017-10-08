@@ -32,9 +32,7 @@ You can [add new functions](https://github.com/Ardenian/ExpressionParser/wiki/Gu
 
 `a*x^2+b*x+c`
 
-You can [add new variables](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-variable), even to parsed expressions. 
-
-Constants like `PI` or `e` are also located here. 
+You can [add new variables](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-variable).
 
 ### Supported
 
