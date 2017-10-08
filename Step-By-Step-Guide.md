@@ -20,9 +20,33 @@ First of all, we need to create the parser. As long as the type is supported, we
 
 Now we can use this parser to get want we want from the parser.
 ```
-var s = "MaX(5+11, 1-9)";
+var s = "Max(5+11, 1-9)";
 var expression = parser.ParseToExpression(s);
 var value = expression.ToValue()
 ```
 
-### 4. Working with the Expression Tree
+### 4. Working with the Expression Tree and Variables
+Why is there this expression between the parser and the raw value ? As stated before, it allows us to make changes without the need to re-parse the string again. Let's take a look on the following example: 
+```
+var parser = new ExpParser<int>();`
+var s = "a*x^2+b*x+c";
+var expression = parser.ParseToExpression(s);
+// but what now ?
+```
+Now we do not have raw values, but variables. In our parser data, we cannot find these variables by default. So what shall we do ?
+
+Our expression contains the parser data and we can add the variables we need.
+
+```
+expression.Data.Variables.Add("a", 5);
+expression.Data.Variables.Add("b", 10);
+expression.Data.Variables.Add("c", 25);
+```
+This would be a parabola with the equation f(x) = 5 * x^2 + 10 * x + 2.
+Changing variables works the same way:
+```
+expression.Data.Variables.Add("x", 1);
+Console.WriteLine($"f(1) = {expression.ToValue()}");
+expression.Data.Variables["x"] = 2;
+Console.WriteLine($"f(expression.Data.Variables["x"]) = {expression.ToValue()}");
+```
