@@ -16,7 +16,7 @@ This parser is written to support most conventions known from your math classes,
 
 `2+5*6/7-13%2^2`
 
-Operators can be used as known from math conventions. There has to be a value on the left and there has to be a value on the right. An important exception is [this](https://github.com/Ardenian/ExpressionParser/wiki/Features#leading-operators). You can also add [your own special behaviour](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-special-behaviour-to-an-operator) to an operator.
+Operators can be used as known from math conventions. There has to be a value on the left and there has to be a value on the right. An important exception is [this](https://github.com/Ardenian/ExpressionParser/wiki/Features#leading-operators). You can also add your own special behaviour to an operator.
 
 You can add new operators.
 
@@ -57,4 +57,4 @@ You can add new variables.
 - `2-5`
 - `(2+x)`
 ###### Note
-This does not concern the '-' operator, you can make it a lead as in `-(5+x)`. If you would like an operator to have a certain behaviour and supporting being lead, check out [Guide: Add special behaviour to an operator](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-special-behaviour-to-an-operator)
+This does not concern the '-' operator, you can make it a lead as in `-(5+x)`.
