@@ -18,7 +18,7 @@ This parser is written to support most conventions known from your math classes,
 
 Operators can be used as known from math conventions. There has to be a value on the left and there has to be a value on the right. An important exception is [this](https://github.com/Ardenian/ExpressionParser/wiki/Features#leading-operators). You can also add [your own special behaviour](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-special-behaviour-to-an-operator) to an operator.
 
-You can [add new operators](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-operator).
+You can add new operators.
 
 ### Functions
 
@@ -26,13 +26,13 @@ You can [add new operators](https://github.com/Ardenian/ExpressionParser/wiki/Gu
 
 Functions take arguments and return a value based on them.
 
-You can [add new functions](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-function).
+You can add new functions.
 
 ### Variables
 
 `a*x^2+b*x+c`
 
-You can [add new variables](https://github.com/Ardenian/ExpressionParser/wiki/Guides#add-a-new-variable).
+You can add new variables.
 
 ### Supported
 
